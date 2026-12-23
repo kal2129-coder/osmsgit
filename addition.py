@@ -1,4 +1,4 @@
 def add(a, b):
-    print("Addition result:", a + b)
+    return a + b + 10
 
-add(20, 10)
+print(add(10, 5))
